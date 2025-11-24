@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: #f0f0f7;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+.space-around {
+    justify-content: space-around;
+}
+.space-between {
+    justify-content: space-between;
+}
+.middle {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    border-radius:0px;
+    box-shadow: 8px 8px 4px rgba(161, 205, 245, 0.3);
+    background-color: #f0f0f7;
+}
+.card-header {
+    border-bottom: 1px solid lightgrey;
+    border-top-right-radius: 14px;
+    border-top-left-radius: 14px;
+}
+.card-footer {
+    border-top: 1px solid lightgrey;
+    border-bottom-right-radius: 14px;
+    border-bottom-left-radius: 14px;
+}
+
+.form-control {
+    border: none;
+    border-bottom: 2px solid lightgrey;
+    width: 100%;
+}
+.form-control:focus {
+    outline: none;
+    border-bottom: 2px solid rgb(160, 195, 235);
+}
+.form-group {
+    position: relative;
+    display: flex;
+    gap: 10px;
+}
+.form-label {
+    position: absolute;
+    top: 20%;
+    transform: translateY(-50%);
+    transition-duration: 500ms;
+    font-weight: 200;
+
+}
+.form-control:focus ~ .form-label, .form-control:not(:placeholder-shown) ~ .form-label{
+    top: -30%;
+    font-size: 80%;
+    font-weight: 600;
+}
+.nav {
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 10px 4px rgba(0, 13, 16, 0.4);
+    border-radius:0px;
+}
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    margin-left: 60px;
+}
+
+.nav-menu {
+    margin-right: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.nav-link {
+    text-decoration: none;
+    font-size:18px;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    background-color: #8bc8e5b2;
+    color: rgb(36, 133, 213);
+    border-radius: 15px 9px 15px 9px;
+    height: 30px;
+}
+.btn {
+    border: none;
+    width: 80%;
+    margin-left:10%;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    border-radius: 14px;
+    box-shadow: 8px 8px 4px rgba(88, 89, 90, 0.2);
+    font-size:18px;
+    font-weight: 500;
+
+}
+.img {
+    max-width: 100%;
+    border-radius:0px 15px  0px 15px;
+
+}
+.img-circle {
+    border-radius: 50%;
+}
+.img-bordered {
+    border: 1px solid lightgray;
+    border-radius: 14px;
+}
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    background-color: rgb(160, 186, 231);
+}
+th, td{
+    text-align: center;
+    padding:5px;
+}
+tr:hover {
+    background-color: rgb(242, 246, 249);
+}
+
